@@ -228,7 +228,7 @@
       },
       {
         "month": "2026-12",
-        "supply": 69312.75,
+        "supply": 69272.45,
         "change": 0
       }
     ],
@@ -260,44 +260,44 @@
       },
       {
         "year": 2026,
-        "supply": 69312.75,
+        "supply": 69272.45,
         "change": -9
       }
     ],
     "chains": [
       {
         "chain": "Ethereum",
-        "amount": 43684,
-        "percentage": 63
+        "amount": 43667,
+        "percentage": 63.1
       },
       {
         "chain": "Solana",
-        "amount": 6226,
-        "percentage": 9
+        "amount": 6161,
+        "percentage": 8.9
       },
       {
         "chain": "Hyperliquid L1",
-        "amount": 5554,
-        "percentage": 8
+        "amount": 5636,
+        "percentage": 8.1
       },
       {
         "chain": "Base",
-        "amount": 4140,
+        "amount": 4156,
         "percentage": 6
       },
       {
         "chain": "Arc",
-        "amount": 2025,
+        "amount": 2022,
         "percentage": 2.9
       },
       {
         "chain": "Arbitrum",
-        "amount": 2002,
-        "percentage": 2.9
+        "amount": 1947,
+        "percentage": 2.8
       },
       {
         "chain": "Polygon",
-        "amount": 1537,
+        "amount": 1552,
         "percentage": 2.2
       },
       {
@@ -306,12 +306,12 @@
         "percentage": 2.1
       },
       {
-        "chain": "Others (120)",
-        "amount": 2640,
+        "chain": "Others (119)",
+        "amount": 2622,
         "percentage": 3.8
       }
     ],
-    "last_updated": "2026-12-18T07:51:18.489Z"
+    "last_updated": "2026-12-19T07:32:52.537Z"
   },
   "usdt": {
     "monthly": [
@@ -542,8 +542,8 @@
       },
       {
         "month": "2026-12",
-        "supply": 171534.72,
-        "change": -1
+        "supply": 170078.38,
+        "change": -2
       }
     ],
     "yearly": [
@@ -574,42 +574,42 @@
       },
       {
         "year": 2026,
-        "supply": 171534.72,
-        "change": -8
+        "supply": 170078.38,
+        "change": -9
       }
     ],
     "chains": [
       {
         "chain": "Tron",
-        "amount": 89938,
-        "percentage": 52.5
+        "amount": 88916,
+        "percentage": 52.3
       },
       {
         "chain": "Ethereum",
-        "amount": 65158,
-        "percentage": 38
+        "amount": 64927,
+        "percentage": 38.2
       },
       {
         "chain": "BSC",
-        "amount": 9173,
+        "amount": 9177,
         "percentage": 5.4
       },
       {
         "chain": "Solana",
-        "amount": 2087,
+        "amount": 1958,
         "percentage": 1.2
       },
       {
         "chain": "Arbitrum",
-        "amount": 893,
+        "amount": 903,
         "percentage": 0.5
       },
       {
-        "chain": "Others (93)",
-        "amount": 4173,
+        "chain": "Others (92)",
+        "amount": 4120,
         "percentage": 2.4
       }
     ],
-    "last_updated": "2026-12-18T07:51:18.865Z"
+    "last_updated": "2026-12-19T07:32:52.908Z"
   }
 }
